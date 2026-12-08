@@ -32,9 +32,9 @@ export default function Catalog({
     <section className="catalog-page">
       <div className="catalog-heading">
         <div>
-          <div className="kicker">声优名册</div>
-          <h1>题库总表</h1>
-          <p>一人一条记录，标签可以重叠。</p>
+          <div className="kicker">题库总表</div>
+          <h1>声优图鉴</h1>
+          <p>点击声优姓名查看来源资料。</p>
         </div>
         <button className="button primary" onClick={() => onChoose(tag)}>
           用{tag === "all" ? "全部声优" : "此标签"}填写
@@ -93,10 +93,27 @@ export default function Catalog({
               .slice(currentPage * PAGE_SIZE, (currentPage + 1) * PAGE_SIZE)
               .map((p) => {
                 const references = topicCredits(p.id);
+                const source = p.sources?.find((url) =>
+                  /^https?:\/\//i.test(url),
+                );
                 return (
                   <tr key={p.id}>
                     <th scope="row">
-                      <b>{p.name_ja}</b>
+                      <b>
+                        {source ? (
+                          <a
+                            className="catalog-name-link"
+                            href={source}
+                            target="_blank"
+                            rel="noreferrer"
+                            aria-label={`${p.name_ja}的来源资料（新标签页打开）`}
+                          >
+                            {p.name_ja}
+                          </a>
+                        ) : (
+                          p.name_ja
+                        )}
+                      </b>
                       <span className="catalog-gender">{p.gender}</span>
                     </th>
                     <td>

@@ -2048,6 +2048,11 @@ select:focus {
 .catalog-table a:hover {
   text-decoration: underline;
 }
+.catalog-table .catalog-name-link {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 4px;
+}
 .catalog-row-tags button {
   padding: 4px 8px;
   color: var(--accent);

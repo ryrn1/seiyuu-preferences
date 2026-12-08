@@ -143,7 +143,7 @@ export default function App() {
               className={page === "catalog" ? "nav-active" : ""}
               onClick={() => setPage("catalog")}
             >
-              题库总表
+              声优图鉴
             </button>
             <button
               className={page === "history" ? "nav-active" : ""}
@@ -183,7 +183,7 @@ export default function App() {
           />
         )}
         {page === "catalog" && (
-          <Suspense fallback={<div className="loading">正在打开题库总表…</div>}>
+          <Suspense fallback={<div className="loading">正在打开声优图鉴…</div>}>
             <Catalog
               data={data}
               onChoose={(tag) => {
