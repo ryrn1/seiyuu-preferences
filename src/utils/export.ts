@@ -44,11 +44,44 @@ export function scoreText(session: Session): string {
               ? (levels[score]?.name ?? "未回答")
               : String(score);
     const name = person.name_ja.replace(/[\t\r\n]+/g, " ");
-    return `${name}\t${value}`;
+    return { score, text: `${name}\t${value}` };
   });
+  const groupedRows: string[] = [];
+  if (preference) {
+    const groups = [
+      ...levels.map((level, score) => ({
+        name: level.name,
+        rows: rows.filter((row) => row.score === score),
+        alwaysShow: true,
+      })),
+      {
+        name: "自定义评价",
+        rows: rows.filter((row) => typeof row.score === "string"),
+      },
+      { name: "已跳过", rows: rows.filter((row) => row.score === null) },
+      { name: "未回答", rows: rows.filter((row) => row.score === undefined) },
+    ];
+    for (const group of groups) {
+      if (!group.rows.length && !("alwaysShow" in group && group.alwaysShow))
+        continue;
+      groupedRows.push(
+        `【${group.name}｜${group.rows.length}人】`,
+        ...(group.rows.length
+          ? group.rows.map((row) => row.text)
+          : ["（暂无）"]),
+        "",
+      );
+    }
+  }
   return [
-    preference ? "声优\t评价" : "声优\t分数（0–5）",
-    ...rows,
+    ...(preference
+      ? [
+          "声优喜好表（按档位分组）",
+          `共 ${session.people.length} 位声优`,
+          "",
+          ...groupedRows,
+        ]
+      : ["声优\t分数（0–5）", ...rows.map((row) => row.text)]),
     ...(session.scope.bank
       ? [
           "",
