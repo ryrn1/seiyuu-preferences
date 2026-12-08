@@ -13,6 +13,7 @@ import { MODES } from "../config/scoring";
 import { BANKS, filterBank, type Bank } from "../config/banks";
 export default function Home({
   data,
+  initialBank = "core",
   current,
   onStart,
   onResume,
@@ -20,6 +21,7 @@ export default function Home({
   onAbout,
 }: {
   data: Seiyuu[];
+  initialBank?: Bank;
   current: Session | null;
   onStart: (
     mode: Mode,
@@ -37,7 +39,7 @@ export default function Home({
     [era, setEra] = useState("all"),
     [advanced, setAdvanced] = useState(false),
     [customCount, setCustomCount] = useState(""),
-    [bank, setBank] = useState<Bank>("core");
+    [bank, setBank] = useState<Bank>(initialBank);
   const bankData = filterBank(data, bank);
   const eras = [
     ...new Set(
@@ -134,10 +136,10 @@ export default function Home({
       <section id="modes" className="mode-section">
         <div className="section-heading">
           <div>
-            <h2>先选题库，再选题量</h2>
+            <h2>按标签选人，再选题量</h2>
           </div>
         </div>
-        <div className="bank-selector" role="group" aria-label="题库范围">
+        <div className="bank-selector" role="group" aria-label="标签范围">
           {(Object.keys(BANKS) as Bank[]).map((key) => (
             <button
               key={key}

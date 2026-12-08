@@ -1939,6 +1939,151 @@ select:focus {
   color: var(--muted);
   margin: 12px 0 0;
 }
+.catalog-page {
+  padding: 42px 0;
+}
+.catalog-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.catalog-heading h1 {
+  margin: 8px 0 12px;
+  font-size: 32px;
+}
+.catalog-heading p {
+  margin: 0;
+  color: var(--muted);
+}
+.catalog-tags,
+.catalog-row-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.catalog-tags button,
+.catalog-row-tags button {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  padding: 8px 12px;
+  font-size: 13px;
+}
+.catalog-tags button[aria-pressed="true"] {
+  background: var(--soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.catalog-tags button span {
+  margin-left: 10px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.catalog-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 24px 0 16px;
+}
+.catalog-controls input,
+.catalog-controls select {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  min-width: 0;
+}
+.catalog-controls input {
+  flex: 1;
+  max-width: 480px;
+}
+.catalog-controls > span {
+  margin-left: auto;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.catalog-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--panel);
+}
+.catalog-table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: 13px;
+}
+.catalog-table th,
+.catalog-table td {
+  padding: 18px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  line-height: 1.8;
+}
+.catalog-table thead {
+  background: var(--soft);
+}
+.catalog-table tbody th {
+  width: 20%;
+  min-width: 140px;
+  font-weight: 400;
+}
+.catalog-table td:nth-child(2) {
+  width: 35%;
+  min-width: 170px;
+}
+.catalog-table td:last-child {
+  min-width: 230px;
+}
+.catalog-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.catalog-table a {
+  text-decoration: none;
+}
+.catalog-table a:hover {
+  text-decoration: underline;
+}
+.catalog-row-tags button {
+  padding: 4px 8px;
+  color: var(--accent);
+  font-size: 12px;
+}
+.catalog-gender {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+.catalog-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+}
+.catalog-empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+@media (max-width: 650px) {
+  .catalog-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .catalog-controls {
+    flex-wrap: wrap;
+  }
+  .catalog-controls input {
+    flex-basis: 100%;
+    max-width: none;
+  }
+}
 @media (max-width: 950px) {
   .bank-selector {
     grid-template-columns: repeat(2, minmax(0, 1fr));

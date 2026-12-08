@@ -11,6 +11,7 @@ import { DATABASE_VERSION } from "./config/scoring";
 import CurationPolicy from "./components/CurationPolicy";
 import { filterBank, type Bank } from "./config/banks";
 const Results = lazy(() => import("./pages/Results"));
+const Catalog = lazy(() => import("./pages/Catalog"));
 const data: Seiyuu[] = rawData;
 const initialCurrent = read<Session | null>("current", null);
 export default function App() {
@@ -21,7 +22,9 @@ export default function App() {
     const stored = read<unknown>("history", []);
     return Array.isArray(stored) ? stored.filter(validateSession) : [];
   });
-  const [page, setPage] = useState<"home" | "quiz" | "results" | "history">(
+  const [page, setPage] = useState<
+    "home" | "quiz" | "results" | "history" | "catalog"
+  >(
     initialCurrent &&
       validateSession(initialCurrent) &&
       !initialCurrent.completedAt &&
@@ -32,6 +35,7 @@ export default function App() {
   const [selected, setSelected] = useState<Session | null>(null),
     [about, setAbout] = useState(false),
     [toast, setToast] = useState("");
+  const [initialBank, setInitialBank] = useState<Bank>("core");
   const [theme, setTheme] = useState(() =>
     read<string>(
       "theme",
@@ -136,6 +140,12 @@ export default function App() {
               探索喜好表
             </button>
             <button
+              className={page === "catalog" ? "nav-active" : ""}
+              onClick={() => setPage("catalog")}
+            >
+              题库总表
+            </button>
+            <button
               className={page === "history" ? "nav-active" : ""}
               onClick={() => setPage("history")}
             >
@@ -158,6 +168,7 @@ export default function App() {
         {page === "home" && (
           <Home
             data={data}
+            initialBank={initialBank}
             current={current}
             onStart={start}
             onResume={() => {
@@ -170,6 +181,17 @@ export default function App() {
             onHistory={() => setPage("history")}
             onAbout={() => setAbout(true)}
           />
+        )}
+        {page === "catalog" && (
+          <Suspense fallback={<div className="loading">正在打开题库总表…</div>}>
+            <Catalog
+              data={data}
+              onChoose={(tag) => {
+                setInitialBank(tag);
+                setPage("home");
+              }}
+            />
+          </Suspense>
         )}
         {page === "quiz" && current && (
           <Quiz
@@ -292,7 +314,12 @@ export default function App() {
             <h3>数据与隐私</h3>
             <p>
               选择与记录保存在当前浏览器中，无需账号。
-              {import.meta.env.VITE_ENABLE_AI !== "false" && <>主动点击 AI 吐槽时，会将已填写的声优、选项和自定义评价发送给 DeepSeek。</>}
+              {import.meta.env.VITE_ENABLE_AI !== "false" && (
+                <>
+                  主动点击 AI 吐槽时，会将已填写的声优、选项和自定义评价发送给
+                  DeepSeek。
+                </>
+              )}
               清除浏览器数据可能导致记录丢失，请通过「我的记录」导出备份。JSON
               导入只接受有效答题记录。
             </p>

@@ -14,6 +14,7 @@ export interface Seiyuu {
   representative_works?: string[];
   image?: string | null;
   tags?: string[];
+  catalog_tags?: string[];
   sources?: string[];
   curation?: {
     policy: string;

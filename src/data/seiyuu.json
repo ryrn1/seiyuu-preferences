@@ -6,6 +6,10 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile.php?id=82"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -44,7 +48,11 @@
           "source": "https://www.imenterprise.jp/profile.php?id=74"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "shimono",
@@ -53,6 +61,9 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -91,7 +102,11 @@
           "source": "https://www.imenterprise.jp/profile.php?id=26"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "otsuka",
@@ -100,6 +115,10 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -138,7 +157,11 @@
           "source": "https://www.imenterprise.jp/profile.php?id=52"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "amasaki",
@@ -147,6 +170,10 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -185,7 +212,10 @@
           "source": "https://www.imenterprise.jp/profile.php?id=33"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "sato",
@@ -194,6 +224,9 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -232,7 +265,10 @@
           "source": "https://www.imenterprise.jp/profile.php?id=68"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "majima",
@@ -241,6 +277,9 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -279,7 +318,10 @@
           "source": "https://www.imenterprise.jp/profile.php?id=25"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "nagatsuka",
@@ -288,6 +330,10 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -326,7 +372,10 @@
           "source": "https://www.imenterprise.jp/profile.php?id=29"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "takagi",
@@ -335,6 +384,9 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -373,7 +425,11 @@
           "source": "https://www.imenterprise.jp/profile.php?id=30"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "tone",
@@ -382,6 +438,9 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -420,7 +479,11 @@
           "source": "https://www.imenterprise.jp/profile.php?id=31"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "bangdream"
+    ]
   },
   {
     "id": "yanagita",
@@ -429,6 +492,9 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -438,6 +504,9 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -447,6 +516,9 @@
     "gender": "男性",
     "sources": [
       "https://www.imenterprise.jp/profile_list_male.php"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -484,7 +556,10 @@
           "source": "https://www.imenterprise.jp/profile.php?id=44"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "im-f-054",
@@ -521,7 +596,10 @@
           "source": "https://www.imenterprise.jp/profile.php?id=70"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "im-f-063",
@@ -558,7 +636,10 @@
           "source": "https://www.imenterprise.jp/profile.php?id=78"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "av-f-004",
@@ -597,7 +678,11 @@
           "source": "https://kumakumakumabear.com/1st/chara/01.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "av-f-007",
@@ -634,7 +719,11 @@
           "source": "https://www.artsvision.co.jp/talent/14380/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "av-f-008",
@@ -671,7 +760,10 @@
           "source": "https://www.artsvision.co.jp/talent/14408/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "av-f-009",
@@ -708,7 +800,11 @@
           "source": "https://www.artsvision.co.jp/talent/14389/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "av-f-015",
@@ -745,7 +841,11 @@
           "source": "https://www.artsvision.co.jp/talent/14336/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "av-f-018",
@@ -782,7 +882,11 @@
           "source": "https://www.artsvision.co.jp/talent/14309/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "av-f-020",
@@ -819,7 +923,10 @@
           "source": "https://www.artsvision.co.jp/talent/14319/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "av-f-025",
@@ -856,7 +963,10 @@
           "source": "https://www.artsvision.co.jp/talent/14244/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-484131aeafe8",
@@ -893,7 +1003,11 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%81%9F%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&cell004=&name=%E9%AB%98%E6%A9%8B%E3%80%80%E6%9D%8E%E4%BE%9D&id=236&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-0734bcc092df",
@@ -930,7 +1044,11 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%81%82%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&page=2&cell004=&name=%E4%B8%8A%E7%94%B0%E3%80%80%E9%BA%97%E5%A5%88&id=162&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-d835f1a55b59",
@@ -967,7 +1085,10 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%81%9F%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&cell004=&name=%E7%94%B0%E4%B8%AD%E3%80%80%E7%BE%8E%E6%B5%B7&id=242&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-5397a6ae9142",
@@ -1004,7 +1125,10 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%81%95%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&page=2&cell004=&name=%E8%8A%B9%E6%BE%A4%E3%80%80%E5%84%AA&id=229&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-329da5782c14",
@@ -1041,7 +1165,10 @@
           "source": "https://www.81produce.co.jp/dcms_plusdb/index.php/item?cell003=%E3%81%82%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&cell004=&name=%E8%8C%9C%E5%B1%8B%E3%80%80%E6%97%A5%E6%B5%B7%E5%A4%8F&id=149&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-fc5c4a89f84b",
@@ -1078,7 +1205,11 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%82%84%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&cell004=&name=%E5%B1%B1%E4%B8%8B%E3%80%80%E4%B8%83%E6%B5%B7&id=326&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-9c362da799db",
@@ -1115,7 +1246,10 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%82%84%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&cell004=&name=%E5%90%89%E5%B2%A1%E3%80%80%E8%8C%89%E7%A5%90&id=335&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-3f090f6d88ec",
@@ -1152,7 +1286,10 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%81%82%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&cell004=&name=%E9%9D%92%E5%B1%B1%E3%80%80%E5%90%89%E8%83%BD&id=146&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-a1ef1443c715",
@@ -1189,7 +1326,10 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%81%82%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&page=2&cell004=&name=%E5%A4%A7%E4%B9%85%E4%BF%9D%E3%80%80%E7%91%A0%E7%BE%8E&id=169&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-7814ecd532d4",
@@ -1226,7 +1366,11 @@
           "source": "https://www.stardust.co.jp/talent/voiceactor/katoemiri/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "bangdream"
+    ]
   },
   {
     "id": "female-f7c492ab7229",
@@ -1263,7 +1407,10 @@
           "source": "https://www.aoni.co.jp/search/sawashiro-miyuki.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-936d4a86610b",
@@ -1300,7 +1447,10 @@
           "source": "https://www.aoni.co.jp/search/yuki-aoi.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-d182b447219d",
@@ -1337,7 +1487,11 @@
           "source": "https://www.aoni.co.jp/search/sakura-ayane.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "bangdream"
+    ]
   },
   {
     "id": "female-72d655f1dc33",
@@ -1374,7 +1528,10 @@
           "source": "https://www.aoni.co.jp/search/inoue-marina.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-a9266ce1f4bd",
@@ -1411,7 +1568,10 @@
           "source": "https://www.aoni.co.jp/search/kohno-marika.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-d3f9b1162075",
@@ -1448,7 +1608,10 @@
           "source": "https://www.aoni.co.jp/search/ito-kanae.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-b02334b0a950",
@@ -1485,7 +1648,10 @@
           "source": "https://www.aoni.co.jp/search/kuwashima-houko.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-1bd53256da92",
@@ -1522,7 +1688,10 @@
           "source": "https://www.aoni.co.jp/search/hisakawa-aya.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-82769c399ac2",
@@ -1559,7 +1728,10 @@
           "source": "https://www.aoni.co.jp/search/nozawa-masako.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-49e21e47142f",
@@ -1596,7 +1768,10 @@
           "source": "https://www.aoni.co.jp/search/tanaka-mayumi.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-b043565e9a0e",
@@ -1633,7 +1808,11 @@
           "source": "https://haikyo.co.jp/profile/profile.php?ActorID=12722"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-dea04e3164af",
@@ -1670,7 +1849,11 @@
           "source": "https://www.aoni.co.jp/search/tsuda-minami.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-17591050d462",
@@ -1707,7 +1890,11 @@
           "source": "https://www.aoni.co.jp/search/shimoji-shino.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-49879a0e02f0",
@@ -1744,7 +1931,10 @@
           "source": "https://www.aoni.co.jp/search/shoji-umeka.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-5301f5d2059f",
@@ -1781,7 +1971,10 @@
           "source": "https://www.aoni.co.jp/search/minaguchi-yuko.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-f8c2dc0c60d2",
@@ -1818,7 +2011,11 @@
           "source": "https://osawa-inc.co.jp/women/hanazawakana/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-791cd5fd5f7d",
@@ -1855,7 +2052,10 @@
           "source": "https://osawa-inc.co.jp/women/kayanoai/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-216b926e6c11",
@@ -1892,7 +2092,10 @@
           "source": "https://osawa-inc.co.jp/women/notomamiko/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-94f1335c7189",
@@ -1929,7 +2132,10 @@
           "source": "https://osawa-inc.co.jp/women/kawasumiayako/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-2449d6a92f6e",
@@ -1966,7 +2172,11 @@
           "source": "https://osawa-inc.co.jp/women/tanedarisa/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-81643b2317f5",
@@ -2003,7 +2213,10 @@
           "source": "https://osawa-inc.co.jp/women/iguchiyuka/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-95b6cc9767f5",
@@ -2040,7 +2253,10 @@
           "source": "https://osawa-inc.co.jp/women/uchiyamayumi/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-ec824f436d66",
@@ -2077,7 +2293,10 @@
           "source": "https://osawa-inc.co.jp/women/koharakonomi/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-657c150a6c57",
@@ -2114,7 +2333,10 @@
           "source": "https://osawa-inc.co.jp/women/ishigamishizuka/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-d498fc6fa1da",
@@ -2151,7 +2373,10 @@
           "source": "https://osawa-inc.co.jp/women/shimabukuromiyuri/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-c4f648f2d2c0",
@@ -2188,7 +2413,11 @@
           "source": "https://raccoon-dog.co.jp/talent/r09-kitou.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "lovelive"
+    ]
   },
   {
     "id": "female-a81d9ddddfb8",
@@ -2225,7 +2454,10 @@
           "source": "https://raccoon-dog.co.jp/talent/r10-iwami.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-1d723ccf0bc4",
@@ -2262,7 +2494,10 @@
           "source": "https://www.raccoon-dog.co.jp/talent/r11-hasegawa.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-9ce888136b68",
@@ -2299,7 +2534,10 @@
           "source": "https://musicrayn.com/s/mra/artist/kotobuki_minako?ima=0949&artist=kotobuki_minako"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-18c2711d766d",
@@ -2336,7 +2574,10 @@
           "source": "https://musicrayn.com/s/mra/artist/takagaki_ayahi?ima=0949&artist=takagaki_ayahi"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-6659d120e33f",
@@ -2373,7 +2614,11 @@
           "source": "https://musicrayn.com/s/mra/artist/tomatsu_haruka?ima=0949&artist=tomatsu_haruka"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-6649d9d62517",
@@ -2410,7 +2655,10 @@
           "source": "https://musicrayn.com/s/mra/artist/toyosaki_aki?ima=0949&artist=toyosaki_aki"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-0814e3e40dc5",
@@ -2447,7 +2695,11 @@
           "source": "https://musicrayn.com/s/mra/artist/asakura_momo?ima=0949&artist=asakura_momo"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-e1e35b35f720",
@@ -2484,7 +2736,11 @@
           "source": "https://musicrayn.com/s/mra/artist/amamiya_sora?ima=0949&artist=amamiya_sora"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-fb4afc216827",
@@ -2521,7 +2777,11 @@
           "source": "https://musicrayn.com/s/mra/artist/natsukawa_shiina?ima=0949&artist=natsukawa_shiina"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-7bc0e96a2433",
@@ -2558,7 +2818,11 @@
           "source": "https://www.amuse.co.jp/artist/A8884/index.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-f030ca92bbe8",
@@ -2597,7 +2861,11 @@
           "source": "https://revuestarlight.com/animation/tv/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-f82e469352ae",
@@ -2634,7 +2902,11 @@
           "source": "https://www.amuse.co.jp/artist/A8701/index.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-26178739b235",
@@ -2671,7 +2943,10 @@
           "source": "https://stylecube.jp/talents/yui/index.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-c8ca03cc3397",
@@ -2708,7 +2983,10 @@
           "source": "https://stylecube.jp/talents/kaori/index.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-32d1c10b6376",
@@ -2745,7 +3023,12 @@
           "source": "https://voicekit.jp/talent/itomiku/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas",
+      "bangdream"
+    ]
   },
   {
     "id": "female-e63b116451e1",
@@ -2782,7 +3065,10 @@
           "source": "https://www.starcrew.co.jp/talent/mizukinana/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-5b2139f6832f",
@@ -2819,7 +3105,10 @@
           "source": "https://www.starcrew.co.jp/talent/hidakarina/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-85207dbb7cba",
@@ -2856,7 +3145,11 @@
           "source": "https://intention-k.com/profile/nao_toyama"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-06f5fdc13c99",
@@ -2893,7 +3186,11 @@
           "source": "https://avex-pictures.co.jp/lineup/91485/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-a6d56c295aef",
@@ -2930,7 +3227,11 @@
           "source": "https://sigma7.co.jp/actors/ichinose_kana/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-11d95691006e",
@@ -2967,7 +3268,10 @@
           "source": "https://mausu.net/talent/takada-yuuki_print.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-0009c32597e8",
@@ -3004,7 +3308,10 @@
           "source": "https://mausu.net/talent/fairouz-ai_print.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-5ededaaa3377",
@@ -3041,7 +3348,10 @@
           "source": "https://mausu.net/talent/kakuma-ai_print.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-f2d31ed3eb5c",
@@ -3078,7 +3388,11 @@
           "source": "https://haikyo.co.jp/profile/profile.php?ActorID=11916"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-6f4f877c1b65",
@@ -3115,7 +3429,11 @@
           "source": "https://haikyo.co.jp/profile/profile.php?ActorID=12765"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-59692f96abaf",
@@ -3152,7 +3470,10 @@
           "source": "https://www.atomicmonkey.jp/talent/orikasafumiko"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-9cdd3ca24bed",
@@ -3188,7 +3509,10 @@
           "source": "https://nichinare.co.jp/parameter/actor_actress/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-d690d1d175d6",
@@ -3225,7 +3549,10 @@
           "source": "https://kotochawan.com/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-402b92dadda5",
@@ -3262,7 +3589,10 @@
           "source": "https://emou.net/profile/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-40684466ebc0",
@@ -3299,7 +3629,10 @@
           "source": "https://www.81produce.co.jp/dcms_plusdb/index.php/item?id=237&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-ff43c86e31fa",
@@ -3335,7 +3668,10 @@
           "source": "https://norikohidaka.com/profiles"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-ac71102677f6",
@@ -3372,7 +3708,10 @@
           "source": "https://www.vims.co.jp/talent/974/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-dec427733a32",
@@ -3409,7 +3748,10 @@
           "source": "https://www.tamurayukari.com/profile/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-288bb78f58f8",
@@ -3447,7 +3789,10 @@
           "source": "https://www.youtube.com/watch?v=XXOXjxpicw8"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-43f4b879517a",
@@ -3484,7 +3829,10 @@
           "source": "https://axl-one.com/talent/minase.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-a3b53e33ab51",
@@ -3521,7 +3869,11 @@
           "source": "https://axl-one.com/talent/sanpei.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-6a7c4ddb8376",
@@ -3558,7 +3910,11 @@
           "source": "https://ancheri.co.jp/talent/ayana_taketatsu.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-6bf983b93dd2",
@@ -3595,7 +3951,10 @@
           "source": "https://hirata-office.jp/talent_profile/woman/mikako_komatsu.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-1c23712ea4b5",
@@ -3632,7 +3991,12 @@
           "source": "https://www.toho-ent.co.jp/actor/42200"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas",
+      "bangdream"
+    ]
   },
   {
     "id": "female-b2f56ed78936",
@@ -3669,7 +4033,12 @@
           "source": "https://inspion-agc.co.jp/ja/talent/ohashi-ayaka/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas",
+      "bangdream"
+    ]
   },
   {
     "id": "female-7549e2f3b788",
@@ -3706,7 +4075,12 @@
           "source": "https://inspion-agc.co.jp/ja/talent/tadokoro-azusa/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas",
+      "bangdream"
+    ]
   },
   {
     "id": "female-572cd68409b6",
@@ -3743,7 +4117,10 @@
           "source": "https://www.starcrew.co.jp/talent/misatofukuen/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-33d762ee0c9e",
@@ -3780,7 +4157,10 @@
           "source": "https://holypeak.com/talent/voice-actor-women/yukobayashi/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-37a004fa2288",
@@ -3817,7 +4197,12 @@
           "source": "https://voicekit.jp/talent/uesakasumire/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas",
+      "bangdream"
+    ]
   },
   {
     "id": "female-1472bb18f4f7",
@@ -3854,7 +4239,10 @@
           "source": "https://seigura.com/directory/909/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-1b6a122670ba",
@@ -3891,7 +4279,10 @@
           "source": "https://mausu.net/talent/otani-ikue.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-6a2284a923eb",
@@ -3928,7 +4319,10 @@
           "source": "https://mausu.net/talent/kuwahara-yuuki.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-5553bdb44c32",
@@ -3965,7 +4359,11 @@
           "source": "https://mausu.net/talent/igarashi-hiromi_print.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-3512865c0abe",
@@ -4002,7 +4400,11 @@
           "source": "https://mausu.net/talent/matsuzaki-rei_print.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-9a720d2cb6cd",
@@ -4039,7 +4441,10 @@
           "source": "https://seigura.com/directory/237/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-b9b0ac2eb44e",
@@ -4076,7 +4481,10 @@
           "source": "https://seigura.com/directory/822/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-3c96e1876e2d",
@@ -4113,7 +4521,10 @@
           "source": "https://seigura.com/magazine_books/116699/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-b36ad22d8f09",
@@ -4150,7 +4561,11 @@
           "source": "https://seigura.com/directory/1097/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-a39d8dc4ccdf",
@@ -4187,7 +4602,11 @@
           "source": "https://seigura.com/directory/270/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-ddf5f66cbbd8",
@@ -4224,7 +4643,11 @@
           "source": "https://seigura.com/directory/1120/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-224890cad253",
@@ -4261,7 +4684,10 @@
           "source": "https://seigura.com/directory/233/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-b8f8804b32a4",
@@ -4298,7 +4724,10 @@
           "source": "https://www.kenproduction.co.jp/talent/8"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-144bc4be0a7b",
@@ -4335,7 +4764,10 @@
           "source": "https://www.kenproduction.co.jp/talent/66"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-d15ecd0ac242",
@@ -4372,7 +4804,11 @@
           "source": "https://www.kenproduction.co.jp/talent/165"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "lovelive"
+    ]
   },
   {
     "id": "female-357c4cca30ee",
@@ -4409,7 +4845,10 @@
           "source": "https://www.kenproduction.co.jp/talent/23"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-ab36010cd6bb",
@@ -4446,7 +4885,10 @@
           "source": "https://seigura.com/directory/368/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-c55c0a3e4341",
@@ -4483,7 +4925,10 @@
           "source": "https://seigura.com/directory/675/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-38bd5eebff13",
@@ -4520,7 +4965,11 @@
           "source": "https://seigura.com/directory/406/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "bangdream"
+    ]
   },
   {
     "id": "female-35e7130fc6fd",
@@ -4557,7 +5006,10 @@
           "source": "https://seigura.com/directory/1184/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-a1d24a2332b6",
@@ -4594,7 +5046,10 @@
           "source": "https://seigura.com/directory/517/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-c1f977d3d533",
@@ -4631,7 +5086,10 @@
           "source": "https://seigura.com/directory/129/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-9322a6614a43",
@@ -4668,7 +5126,11 @@
           "source": "https://www.artsvision.co.jp/talent/14219/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-9162582f4366",
@@ -4705,7 +5167,11 @@
           "source": "https://www.artsvision.co.jp/talent/14327/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-93ea7c8e434c",
@@ -4742,7 +5208,11 @@
           "source": "https://www.artsvision.co.jp/talent/14251/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-68c290897891",
@@ -4779,7 +5249,10 @@
           "source": "https://www.artsvision.co.jp/talent/14264/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-ce9acd847c23",
@@ -4816,7 +5289,11 @@
           "source": "https://seigura.com/directory/242/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-8f408b4fe9aa",
@@ -4853,7 +5330,11 @@
           "source": "https://seigura.com/directory/312/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-72b3b95ebbe3",
@@ -4890,7 +5371,11 @@
           "source": "https://seigura.com/directory/1384/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-176df863bb2b",
@@ -4927,7 +5412,11 @@
           "source": "https://www.imenterprise.jp/profile.php?id=72"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-cdbe0ffe02a7",
@@ -4964,7 +5453,11 @@
           "source": "https://seigura.com/directory/1079/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-5d32e6e1a1bd",
@@ -5001,7 +5494,11 @@
           "source": "https://seigura.com/directory/114/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-29a32ecdc381",
@@ -5038,7 +5535,10 @@
           "source": "https://seigura.com/directory/370/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-0f543e5f0990",
@@ -5075,7 +5575,11 @@
           "source": "https://seigura.com/directory/1337/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-20a5c321d07f",
@@ -5112,7 +5616,11 @@
           "source": "https://seigura.com/directory/1260/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-5c355f516c3c",
@@ -5149,7 +5657,11 @@
           "source": "https://seigura.com/directory/778/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-5c73ec5e0c95",
@@ -5186,7 +5698,11 @@
           "source": "https://seigura.com/directory/1394/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "imas"
+    ]
   },
   {
     "id": "female-c807d518df67",
@@ -5223,7 +5739,11 @@
           "source": "https://hibiki-cast.jp/hibiki_f/mimori_suzuko/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "lovelive"
+    ]
   },
   {
     "id": "female-23322ef2157d",
@@ -5260,7 +5780,10 @@
           "source": "https://hibiki-cast.jp/hibiki_f/kitta_izumi/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-dcdcd47c8661",
@@ -5297,7 +5820,10 @@
           "source": "https://hibiki-cast.jp/hibiki_f/sasaki_mikoi/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-1b79a02a2afe",
@@ -5334,7 +5860,12 @@
           "source": "https://hibiki-cast.jp/hibiki_f/aimi/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas",
+      "bangdream"
+    ]
   },
   {
     "id": "female-125c6a97f812",
@@ -5371,7 +5902,11 @@
           "source": "https://hibiki-cast.jp/hibiki_f/ito_ayasa/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "bangdream"
+    ]
   },
   {
     "id": "female-7d7b4f3c9cf4",
@@ -5408,7 +5943,11 @@
           "source": "https://hibiki-cast.jp/hibiki_f/aiba_aina/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "bangdream"
+    ]
   },
   {
     "id": "female-95211a96ca37",
@@ -5445,7 +5984,11 @@
           "source": "https://seigura.com/directory/40132/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-80cbf0fe6835",
@@ -5482,7 +6025,10 @@
           "source": "https://seigura.com/directory/39895/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-a8440a45c267",
@@ -5519,7 +6065,10 @@
           "source": "https://seigura.com/directory/1055/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-ca3689b2de26",
@@ -5556,7 +6105,11 @@
           "source": "https://seigura.com/directory/700/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "lovelive"
+    ]
   },
   {
     "id": "female-7994e85aa9e2",
@@ -5593,7 +6146,11 @@
           "source": "https://stay-luck.com/talent/kubo-yurika/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "lovelive"
+    ]
   },
   {
     "id": "female-15a7c41d5848",
@@ -5630,7 +6187,11 @@
           "source": "https://stay-luck.com/talent/tanaka-chiemi/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-a98a49f6091e",
@@ -5667,7 +6228,11 @@
           "source": "https://seigura.com/directory/486/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-76f121f566c7",
@@ -5704,7 +6269,11 @@
           "source": "https://seigura.com/news/80927/?amp=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-a8222a819443",
@@ -5741,7 +6310,11 @@
           "source": "https://seigura.com/directory/6040/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-dc7cc65ff08d",
@@ -5778,7 +6351,11 @@
           "source": "https://seigura.com/directory/492/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "lovelive"
+    ]
   },
   {
     "id": "female-0a2997246f10",
@@ -5815,7 +6392,11 @@
           "source": "https://seigura.com/news/80927/?amp=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-35e2a1d0467b",
@@ -5851,7 +6432,10 @@
           "source": "https://thetv.jp/person/1000068200/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-ffcf9eed4288",
@@ -5888,7 +6472,10 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%81%82%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&cell004=&name=%E9%98%BF%E6%BE%84%E3%80%80%E4%BD%B3%E5%A5%88&id=153&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-e9a9e2f58071",
@@ -5925,7 +6512,10 @@
           "source": "https://www.81produce.co.jp/actor_search/index.php/item?cell003=%E3%82%84%E8%A1%8C&cell029=%E5%A5%B3%E6%80%A7&keyword=&cell028=&cell004=&name=%E7%B1%B3%E6%BE%A4%E3%80%80%E5%86%86&id=337&label=1"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-7d9a41eed661",
@@ -5962,7 +6552,11 @@
           "source": "https://yu-rin.com/pro-woman/murakami-natsumi"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-00b30d6305f5",
@@ -5999,7 +6593,11 @@
           "source": "https://voicekit.jp/talent/nanjoyoshino/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "lovelive"
+    ]
   },
   {
     "id": "female-9337e32ca3a8",
@@ -6036,7 +6634,12 @@
           "source": "https://seigura.com/directory/39371/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "bangdream",
+      "lovelive"
+    ]
   },
   {
     "id": "female-ec19c60952d7",
@@ -6073,7 +6676,11 @@
           "source": "https://seigura.com/directory/1177/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-fff8d658601a",
@@ -6110,7 +6717,11 @@
           "source": "https://stay-luck.com/talent/suwa-nanaka/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-c756da7197ca",
@@ -6147,7 +6758,11 @@
           "source": "https://seigura.com/directory/124/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "bangdream"
+    ]
   },
   {
     "id": "female-21ce5e132aec",
@@ -6184,7 +6799,11 @@
           "source": "https://seigura.com/directory/576/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-a4ce2c9d2438",
@@ -6221,7 +6840,11 @@
           "source": "https://seigura.com/directory/555/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-6f3122cb0786",
@@ -6258,7 +6881,11 @@
           "source": "https://avex-pictures.co.jp/lineup/84228/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "lovelive"
+    ]
   },
   {
     "id": "female-4f5a0a701d49",
@@ -6295,7 +6922,11 @@
           "source": "https://avex-pictures.co.jp/lineup/13332/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-3a2e2d085e38",
@@ -6332,7 +6963,10 @@
           "source": "https://seigura.com/directory/719/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-b0a2aa1c7e09",
@@ -6369,7 +7003,10 @@
           "source": "https://seigura.com/directory/984/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-51c4bf06baea",
@@ -6406,7 +7043,10 @@
           "source": "https://seigura.com/directory/1348/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-140c4909ada4",
@@ -6443,7 +7083,10 @@
           "source": "https://seigura.com/directory/543/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-39defd796525",
@@ -6480,7 +7123,10 @@
           "source": "https://axl-one.com/talent/orikasa.html"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-eaa380697445",
@@ -6517,7 +7163,10 @@
           "source": "https://seigura.com/directory/323/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-c2fb7fa413b8",
@@ -6554,7 +7203,10 @@
           "source": "https://www.imenterprise.jp/profile.php?id=57"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-66eddd3ec3fa",
@@ -6591,7 +7243,10 @@
           "source": "https://seigura.com/directory/930/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended"
+    ]
   },
   {
     "id": "female-00b7fa12bfb0",
@@ -6628,7 +7283,10 @@
           "source": "https://osawa-inc.co.jp/women/watanabeakeno/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-daf65b5d9b99",
@@ -6665,7 +7323,10 @@
           "source": "https://seigura.com/directory/291/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-6b761da5d04d",
@@ -6702,7 +7363,11 @@
           "source": "https://www.tvguide.or.jp/db/cast/cast-273/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "imas"
+    ]
   },
   {
     "id": "female-fe932ca51780",
@@ -6739,7 +7404,10 @@
           "source": "https://seigura.com/directory/757/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-6412e3c314ba",
@@ -6776,7 +7444,10 @@
           "source": "https://seigura.com/directory/1109/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-5f1fdc93461f",
@@ -6813,7 +7484,11 @@
           "source": "https://inari-inc.com/talent/yoko-hikasa/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core",
+      "bangdream"
+    ]
   },
   {
     "id": "female-d2b55222b482",
@@ -6850,7 +7525,10 @@
           "source": "https://seigura.com/directory/963/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-f32633c1f506",
@@ -6887,7 +7565,10 @@
           "source": "https://seigura.com/directory/133/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-75328ccfeb99",
@@ -6924,7 +7605,10 @@
           "source": "https://seigura.com/directory/148/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-bdb4ff896356",
@@ -6961,7 +7645,10 @@
           "source": "https://seigura.com/directory/525/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-23e8ed732b82",
@@ -6998,7 +7685,10 @@
           "source": "https://bright-idea.jp/talent/kaori-fukuhara/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-e53a9abde2e5",
@@ -7035,7 +7725,10 @@
           "source": "https://www.crocodile-ltd.com/talent/omigawa-chiaki"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-fd0121b415f7",
@@ -7071,7 +7764,10 @@
           "source": "https://nakajima-megumi.jp/profile/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-9c24220bb8b2",
@@ -7108,7 +7804,11 @@
           "source": "https://seigura.com/directory/993/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-1dafdc9d12e2",
@@ -7145,7 +7845,11 @@
           "source": "https://seigura.com/directory/161/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-e96e9f2904e9",
@@ -7182,7 +7886,11 @@
           "source": "https://seigura.com/directory/1014/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-2ba6c97ed8c7",
@@ -7219,7 +7927,11 @@
           "source": "https://www.sma.co.jp/s/sma/artist/454"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-33b96283e5a2",
@@ -7255,7 +7967,11 @@
           "source": "https://www.universal-music.co.jp/sagara-mayu/biography/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-6ac9ff09be1d",
@@ -7292,7 +8008,11 @@
           "source": "https://axis-mgt.com/profile/kanako"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "extended",
+      "lovelive"
+    ]
   },
   {
     "id": "female-216f6128460f",
@@ -7329,7 +8049,10 @@
           "source": "https://seigura.com/directory/1197/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-7bd5da441571",
@@ -7366,7 +8089,10 @@
           "source": "https://seigura.com/directory/1359/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-b4c805e46129",
@@ -7403,7 +8129,10 @@
           "source": "https://seigura.com/directory/248/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-9d95907cfa76",
@@ -7440,7 +8169,10 @@
           "source": "https://seigura.com/directory/369/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-41ae3c90d14c",
@@ -7477,7 +8209,10 @@
           "source": "https://seigura.com/directory/585/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-ca0a0d3e5769",
@@ -7514,7 +8249,10 @@
           "source": "https://seigura.com/directory/648/"
         }
       ]
-    }
+    },
+    "catalog_tags": [
+      "core"
+    ]
   },
   {
     "id": "female-8044fc59e208",
@@ -7526,6 +8264,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -7538,6 +8279,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -7550,6 +8295,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -7562,6 +8310,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -7574,6 +8325,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -7586,6 +8340,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -7598,6 +8355,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -7610,6 +8370,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -7622,6 +8386,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core",
+      "lovelive"
     ]
   },
   {
@@ -7634,6 +8402,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core",
+      "bangdream"
     ]
   },
   {
@@ -7646,6 +8418,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7658,6 +8434,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -7670,6 +8449,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "bangdream"
     ]
   },
   {
@@ -7682,6 +8465,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -7694,6 +8480,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7706,6 +8496,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -7718,6 +8511,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7730,6 +8527,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7742,6 +8543,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -7754,6 +8558,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7766,6 +8574,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -7778,6 +8590,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7790,6 +8606,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7802,6 +8622,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -7814,6 +8637,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -7826,6 +8652,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7838,6 +8668,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7850,6 +8684,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7862,6 +8700,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7874,6 +8716,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7886,6 +8732,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7898,6 +8748,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7910,6 +8764,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -7922,6 +8780,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7934,6 +8796,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7946,6 +8812,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7958,6 +8828,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7970,6 +8844,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7982,6 +8860,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -7994,6 +8876,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -8006,6 +8892,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8018,6 +8907,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -8030,6 +8923,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -8042,6 +8939,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8054,6 +8954,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8066,6 +8969,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8078,6 +8984,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core",
+      "imas"
     ]
   },
   {
@@ -8090,6 +9000,10 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended",
+      "imas"
     ]
   },
   {
@@ -8102,6 +9016,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8114,6 +9031,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8126,6 +9046,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8138,6 +9061,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8150,6 +9076,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8162,6 +9091,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8174,6 +9106,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8186,6 +9121,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8198,6 +9136,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8210,6 +9151,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8222,6 +9166,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8234,6 +9181,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8246,6 +9196,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8258,6 +9211,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8270,6 +9226,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8282,6 +9241,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8294,6 +9256,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8306,6 +9271,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8318,6 +9286,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8330,6 +9301,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8342,6 +9316,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8354,6 +9331,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8366,6 +9346,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8378,6 +9361,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8390,6 +9376,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8402,6 +9391,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8414,6 +9406,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8426,6 +9421,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8438,6 +9436,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8450,6 +9451,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8462,6 +9466,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8474,6 +9481,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8486,6 +9496,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8498,6 +9511,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8510,6 +9526,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8522,6 +9541,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8534,6 +9556,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8546,6 +9571,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8558,6 +9586,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8570,6 +9601,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8582,6 +9616,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8594,6 +9631,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8606,6 +9646,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8618,6 +9661,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8630,6 +9676,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8642,6 +9691,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8654,6 +9706,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8666,6 +9721,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8678,6 +9736,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8690,6 +9751,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "core"
     ]
   },
   {
@@ -8702,6 +9766,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8714,6 +9781,9 @@
     "tags": [
       "快速扩展",
       "待核验"
+    ],
+    "catalog_tags": [
+      "extended"
     ]
   },
   {
@@ -8734,6 +9804,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8754,6 +9827,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8774,6 +9850,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8794,6 +9873,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8814,6 +9896,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8834,6 +9919,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8854,6 +9942,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8874,6 +9965,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8894,6 +9988,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8914,6 +10011,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8934,6 +10034,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8954,6 +10057,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8974,6 +10080,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -8994,6 +10103,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9014,6 +10126,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9034,6 +10149,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9054,6 +10172,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9074,6 +10195,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9094,6 +10218,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9114,6 +10241,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9134,6 +10264,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9154,6 +10287,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9174,6 +10310,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9194,6 +10333,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9214,6 +10356,9 @@
       "待核验",
       "アイドルマスター",
       "シャイニーカラーズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9234,6 +10379,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9254,6 +10402,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9274,6 +10425,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9294,6 +10448,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9314,6 +10471,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9334,6 +10494,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9354,6 +10517,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9374,6 +10540,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9394,6 +10563,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9414,6 +10586,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9434,6 +10609,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9454,6 +10632,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9474,6 +10655,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9494,6 +10678,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9514,6 +10701,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9534,6 +10724,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9554,6 +10747,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9574,6 +10770,9 @@
       "待核验",
       "アイドルマスター",
       "ミリオンライブ！"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9594,6 +10793,9 @@
       "待核验",
       "アイドルマスター",
       "765プロ・961プロ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9614,6 +10816,9 @@
       "待核验",
       "アイドルマスター",
       "765プロ・961プロ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9634,6 +10839,9 @@
       "待核验",
       "アイドルマスター",
       "765プロ・961プロ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9654,6 +10862,9 @@
       "待核验",
       "アイドルマスター",
       "765プロ・961プロ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9674,6 +10885,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9694,6 +10908,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9714,6 +10931,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9734,6 +10954,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9754,6 +10977,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9774,6 +11000,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9794,6 +11023,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9814,6 +11046,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9834,6 +11069,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9854,6 +11092,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9874,6 +11115,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9894,6 +11138,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9914,6 +11161,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9934,6 +11184,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9954,6 +11207,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9974,6 +11230,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -9994,6 +11253,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10014,6 +11276,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10034,6 +11299,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10054,6 +11322,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10074,6 +11345,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10094,6 +11368,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10114,6 +11391,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10134,6 +11414,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10154,6 +11437,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10174,6 +11460,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10194,6 +11483,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10214,6 +11506,10 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas",
+      "bangdream"
     ]
   },
   {
@@ -10234,6 +11530,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10254,6 +11553,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10274,6 +11576,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10294,6 +11599,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10314,6 +11622,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10334,6 +11645,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10354,6 +11668,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10374,6 +11691,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10394,6 +11714,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10414,6 +11737,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10434,6 +11760,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10454,6 +11783,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10474,6 +11806,9 @@
       "待核验",
       "アイドルマスター",
       "シンデレラガールズ"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10494,6 +11829,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10514,6 +11852,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10534,6 +11875,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10554,6 +11898,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10574,6 +11921,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10594,6 +11944,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10614,6 +11967,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10634,6 +11990,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10654,6 +12013,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10674,6 +12036,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10694,6 +12059,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10714,6 +12082,9 @@
       "待核验",
       "アイドルマスター",
       "学園アイドルマスター"
+    ],
+    "catalog_tags": [
+      "imas"
     ]
   },
   {
@@ -10737,6 +12108,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10760,6 +12134,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10783,6 +12160,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10806,6 +12186,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10829,6 +12212,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10852,6 +12238,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10875,6 +12264,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10902,6 +12294,10 @@
       "专题新增",
       "BanG Dream!",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "bangdream",
+      "lovelive"
     ]
   },
   {
@@ -10925,6 +12321,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10948,6 +12347,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10971,6 +12373,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -10998,6 +12403,10 @@
       "专题新增",
       "BanG Dream!",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "bangdream",
+      "lovelive"
     ]
   },
   {
@@ -11021,6 +12430,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11044,6 +12456,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11067,6 +12482,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11090,6 +12508,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11113,6 +12534,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11136,6 +12560,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11159,6 +12586,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11182,6 +12612,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11205,6 +12638,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11228,6 +12664,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11251,6 +12690,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11274,6 +12716,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11297,6 +12742,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11320,6 +12768,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11343,6 +12794,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11366,6 +12820,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11389,6 +12846,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11412,6 +12872,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11435,6 +12898,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11458,6 +12924,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11481,6 +12950,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11504,6 +12976,9 @@
       "待核验",
       "专题新增",
       "BanG Dream!"
+    ],
+    "catalog_tags": [
+      "bangdream"
     ]
   },
   {
@@ -11527,6 +13002,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11550,6 +13028,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11573,6 +13054,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11596,6 +13080,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11619,6 +13106,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11642,6 +13132,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11665,6 +13158,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11688,6 +13184,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11711,6 +13210,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11734,6 +13236,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11757,6 +13262,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11780,6 +13288,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11803,6 +13314,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11826,6 +13340,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11849,6 +13366,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11872,6 +13392,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11895,6 +13418,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11918,6 +13444,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11941,6 +13470,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11964,6 +13496,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -11987,6 +13522,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12010,6 +13548,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12033,6 +13574,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12056,6 +13600,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12079,6 +13626,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12102,6 +13652,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12125,6 +13678,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12148,6 +13704,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12171,6 +13730,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12194,6 +13756,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12217,6 +13782,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12240,6 +13808,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12263,6 +13834,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12286,6 +13860,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12309,6 +13886,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12332,6 +13912,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12355,6 +13938,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12378,6 +13964,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   },
   {
@@ -12401,6 +13990,9 @@
       "待核验",
       "专题新增",
       "Love Live!"
+    ],
+    "catalog_tags": [
+      "lovelive"
     ]
   }
 ]
