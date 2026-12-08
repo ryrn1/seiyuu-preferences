@@ -125,12 +125,12 @@ export default function App() {
           <button
             className="brand"
             onClick={() => setPage("home")}
-            aria-label="声优浓度检测局首页"
+            aria-label="声优喜好研究所首页"
           >
             <span className="brand-symbol">
               <AudioLines size={24} />
             </span>
-            <span>声优浓度检测局</span>
+            <span>声优喜好研究所</span>
           </button>
           <nav aria-label="主导航">
             <button
@@ -251,9 +251,9 @@ export default function App() {
       </main>
       <footer className="site-footer">
         <div>
-          <span className="footer-brand">声优浓度检测局</span>
+          <span className="footer-brand">声优喜好研究所</span>
         </div>
-        <span>声优熟悉度喜好表</span>
+        <span>记录声音与作品的偏爱</span>
         <button onClick={() => setAbout(true)}>关于喜好表</button>
       </footer>
       {toast && (
@@ -277,10 +277,10 @@ export default function App() {
             >
               <X size={19} />
             </button>
-            <div className="kicker">关于声优浓度检测局</div>
+            <div className="kicker">关于声优喜好研究所</div>
             <h2 id="about-title">从声音出发，认识你的热爱。</h2>
             <p>
-              「声优浓度检测局」通过
+              「声优喜好研究所」通过
               GOAT、喜欢、无感、配的什么东西、不熟五档，记录你对声优的个人偏好。
             </p>
             <h3>如何开始？</h3>

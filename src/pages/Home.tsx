@@ -78,9 +78,9 @@ export default function Home({
       <section className="hero">
         <div className="hero-copy">
           <h1>
-            别装路人了，
+            你的耳朵，
             <br />
-            <span>你的喜好有多离谱？</span>
+            <span>到底偏爱谁？</span>
           </h1>
           <div className="hero-actions">
             <button
