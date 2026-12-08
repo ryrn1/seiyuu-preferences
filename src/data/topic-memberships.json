@@ -1,0 +1,750 @@
+{
+  "bangdream": {
+    "name": "BanG Dream! 专题",
+    "members": [
+      {
+        "id": "female-1b79a02a2afe",
+        "group": "Poppin'Party",
+        "role": "戸山香澄",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-f1e49c8d5498",
+        "group": "Poppin'Party",
+        "role": "花園たえ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-4d88e7bf40f5",
+        "group": "Poppin'Party",
+        "role": "牛込りみ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-b2f56ed78936",
+        "group": "Poppin'Party",
+        "role": "山吹沙綾",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-125c6a97f812",
+        "group": "Poppin'Party",
+        "role": "市ヶ谷有咲",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-d182b447219d",
+        "group": "Afterglow",
+        "role": "美竹蘭",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-2ea4eb6526e5",
+        "group": "Afterglow",
+        "role": "青葉モカ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-7814ecd532d4",
+        "group": "Afterglow",
+        "role": "上原ひまり",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-5f1fdc93461f",
+        "group": "Afterglow",
+        "role": "宇田川巴",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-38bd5eebff13",
+        "group": "Afterglow",
+        "role": "羽沢つぐみ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-22497fb69518",
+        "group": "Pastel＊Palettes",
+        "role": "丸山彩",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "ozawa",
+        "group": "Pastel＊Palettes",
+        "role": "氷川日菜",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-37a004fa2288",
+        "group": "Pastel＊Palettes",
+        "role": "白鷺千聖",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-2507469b9d87",
+        "group": "Pastel＊Palettes",
+        "role": "大和麻弥",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-7b1e066d210b",
+        "group": "Pastel＊Palettes",
+        "role": "若宮イヴ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-7d7b4f3c9cf4",
+        "group": "Roselia",
+        "role": "湊友希那",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-bc4731c1a183",
+        "group": "Roselia",
+        "role": "氷川紗夜",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-3360630e4650",
+        "group": "Roselia",
+        "role": "今井リサ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-883be8c536fe",
+        "group": "Roselia",
+        "role": "宇田川あこ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-1b2dfb0f7603",
+        "group": "Roselia",
+        "role": "白金燐子",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-32d1c10b6376",
+        "group": "ハロー、ハッピーワールド！",
+        "role": "弦巻こころ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-7549e2f3b788",
+        "group": "ハロー、ハッピーワールド！",
+        "role": "瀬田薫",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-baf3f4cf24f9",
+        "group": "ハロー、ハッピーワールド！",
+        "role": "北沢はぐみ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-06d31d653173",
+        "group": "ハロー、ハッピーワールド！",
+        "role": "松原花音",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-1c23712ea4b5",
+        "group": "ハロー、ハッピーワールド！",
+        "role": "奥沢美咲／ミッシェル",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-e3d1e7c532b8",
+        "group": "Morfonica",
+        "role": "倉田ましろ",
+        "source": "https://bang-dream.com/artist/morfonica/"
+      },
+      {
+        "id": "female-3040c0de85e8",
+        "group": "Morfonica",
+        "role": "桐ヶ谷透子",
+        "source": "https://bang-dream.com/artist/morfonica/"
+      },
+      {
+        "id": "female-8784bdb8fcbb",
+        "group": "Morfonica",
+        "role": "広町七深",
+        "source": "https://bang-dream.com/artist/morfonica/"
+      },
+      {
+        "id": "female-1567e79a1575",
+        "group": "Morfonica",
+        "role": "二葉つくし",
+        "source": "https://bang-dream.com/artist/morfonica/"
+      },
+      {
+        "id": "female-8483041d058b",
+        "group": "Morfonica",
+        "role": "八潮瑠唯",
+        "source": "https://bang-dream.com/artist/morfonica/"
+      },
+      {
+        "id": "female-41e5153a8f19",
+        "group": "RAISE A SUILEN",
+        "role": "レイヤ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-6c8f2d155547",
+        "group": "RAISE A SUILEN",
+        "role": "ロック",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-872e471845fa",
+        "group": "RAISE A SUILEN",
+        "role": "マスキング",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-9655f49d6d8a",
+        "group": "RAISE A SUILEN",
+        "role": "パレオ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-39e007a12113",
+        "group": "RAISE A SUILEN",
+        "role": "チュチュ",
+        "source": "https://anime.bang-dream.com/filmlive2/cast_staff/"
+      },
+      {
+        "id": "female-d08321d93b79",
+        "group": "MyGO!!!!!",
+        "role": "高松燈",
+        "source": "https://anime.bang-dream.com/mygo/staff-cast/"
+      },
+      {
+        "id": "female-a9ef79b21c1e",
+        "group": "MyGO!!!!!",
+        "role": "千早愛音",
+        "source": "https://anime.bang-dream.com/mygo/staff-cast/"
+      },
+      {
+        "id": "female-7a351f73a5ad",
+        "group": "MyGO!!!!!",
+        "role": "要楽奈",
+        "source": "https://anime.bang-dream.com/mygo/staff-cast/"
+      },
+      {
+        "id": "female-b7a4cd03af7e",
+        "group": "MyGO!!!!!",
+        "role": "長崎そよ",
+        "source": "https://anime.bang-dream.com/mygo/staff-cast/"
+      },
+      {
+        "id": "female-9337e32ca3a8",
+        "group": "MyGO!!!!!",
+        "role": "椎名立希",
+        "source": "https://anime.bang-dream.com/mygo/staff-cast/"
+      },
+      {
+        "id": "female-229ea96ef059",
+        "group": "Ave Mujica",
+        "role": "三角初華",
+        "source": "https://anime.bang-dream.com/avemujica/staff-cast/"
+      },
+      {
+        "id": "female-aa468c9dfe79",
+        "group": "Ave Mujica",
+        "role": "豊川祥子",
+        "source": "https://anime.bang-dream.com/avemujica/staff-cast/"
+      },
+      {
+        "id": "female-51b9e1d14b36",
+        "group": "Ave Mujica",
+        "role": "若葉睦",
+        "source": "https://anime.bang-dream.com/avemujica/staff-cast/"
+      },
+      {
+        "id": "female-19ee08eca66e",
+        "group": "Ave Mujica",
+        "role": "八幡海鈴",
+        "source": "https://anime.bang-dream.com/avemujica/staff-cast/"
+      },
+      {
+        "id": "female-e99d0e3ee648",
+        "group": "Ave Mujica",
+        "role": "祐天寺にゃむ",
+        "source": "https://anime.bang-dream.com/avemujica/staff-cast/"
+      },
+      {
+        "id": "female-6f1dda77863c",
+        "group": "夢限大みゅーたいぷ",
+        "role": "仲町あられ",
+        "source": "https://bang-dream.com/artist/yumemita/"
+      },
+      {
+        "id": "female-8e26782b8cde",
+        "group": "夢限大みゅーたいぷ",
+        "role": "宮永ののか",
+        "source": "https://bang-dream.com/artist/yumemita/"
+      },
+      {
+        "id": "female-7d9debc38bea",
+        "group": "夢限大みゅーたいぷ",
+        "role": "峰月律",
+        "source": "https://bang-dream.com/artist/yumemita/"
+      },
+      {
+        "id": "female-47a033216e3e",
+        "group": "夢限大みゅーたいぷ",
+        "role": "藤都子",
+        "source": "https://bang-dream.com/artist/yumemita/"
+      },
+      {
+        "id": "female-a60c08d1db0c",
+        "group": "夢限大みゅーたいぷ",
+        "role": "千石ユノ",
+        "source": "https://bang-dream.com/artist/yumemita/"
+      },
+      {
+        "id": "female-2bbf731dea0f",
+        "group": "Roselia（旧キャスト）",
+        "role": "今井リサ（旧キャスト）",
+        "source": "https://bang-dream.com/"
+      },
+      {
+        "id": "female-c756da7197ca",
+        "group": "Roselia（旧キャスト）",
+        "role": "白金燐子（旧キャスト）",
+        "source": "https://bang-dream.com/"
+      }
+    ]
+  },
+  "lovelive": {
+    "name": "Love Live! 专题",
+    "members": [
+      {
+        "id": "female-9c24220bb8b2",
+        "group": "μ’s",
+        "role": "高坂穂乃果",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-00b30d6305f5",
+        "group": "μ’s",
+        "role": "絢瀬絵里",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-a39d8dc4ccdf",
+        "group": "μ’s",
+        "role": "南ことり",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-c807d518df67",
+        "group": "μ’s",
+        "role": "園田海未",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-1dafdc9d12e2",
+        "group": "μ’s",
+        "role": "星空凛",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-e96e9f2904e9",
+        "group": "μ’s",
+        "role": "西木野真姫",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-a98a49f6091e",
+        "group": "μ’s",
+        "role": "東條希",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-7994e85aa9e2",
+        "group": "μ’s",
+        "role": "小泉花陽",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-6f3122cb0786",
+        "group": "μ’s",
+        "role": "矢澤にこ",
+        "source": "https://www.lovelive-anime.jp/otonokizaka/caststaff.html"
+      },
+      {
+        "id": "female-e63d9517345a",
+        "group": "Aqours",
+        "role": "高海千歌",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-d15ecd0ac242",
+        "group": "Aqours",
+        "role": "桜内梨子",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-fff8d658601a",
+        "group": "Aqours",
+        "role": "松浦果南",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-a4ce2c9d2438",
+        "group": "Aqours",
+        "role": "黒澤ダイヤ",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-21ce5e132aec",
+        "group": "Aqours",
+        "role": "渡辺曜",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-e03d04fbb52b",
+        "group": "Aqours",
+        "role": "津島善子",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-6ac9ff09be1d",
+        "group": "Aqours",
+        "role": "国木田花丸",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-ca3689b2de26",
+        "group": "Aqours",
+        "role": "小原鞠莉",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-ddf5f66cbbd8",
+        "group": "Aqours",
+        "role": "黒澤ルビィ",
+        "source": "https://www.lovelive-anime.jp/uranohoshi/caststaff.php"
+      },
+      {
+        "id": "female-a8222a819443",
+        "group": "虹ヶ咲学園",
+        "role": "上原歩夢",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-33b96283e5a2",
+        "group": "虹ヶ咲学園",
+        "role": "中須かすみ",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-7bc0e96a2433",
+        "group": "虹ヶ咲学園",
+        "role": "桜坂しずく",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-dc7cc65ff08d",
+        "group": "虹ヶ咲学園",
+        "role": "朝香果林",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-7d9a41eed661",
+        "group": "虹ヶ咲学園",
+        "role": "宮下愛",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-c4f648f2d2c0",
+        "group": "虹ヶ咲学園",
+        "role": "近江彼方",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-9337e32ca3a8",
+        "group": "虹ヶ咲学園",
+        "role": "優木せつ菜",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-0a2997246f10",
+        "group": "虹ヶ咲学園",
+        "role": "エマ・ヴェルデ",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-15a7c41d5848",
+        "group": "虹ヶ咲学園",
+        "role": "天王寺璃奈",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-f030ca92bbe8",
+        "group": "虹ヶ咲学園",
+        "role": "三船栞子",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-76f121f566c7",
+        "group": "虹ヶ咲学園",
+        "role": "ミア・テイラー",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-00da8f8c73a8",
+        "group": "虹ヶ咲学園",
+        "role": "鐘嵐珠",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-2ba6c97ed8c7",
+        "group": "虹ヶ咲学園",
+        "role": "高咲侑",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-0b8b8533828f",
+        "group": "虹ヶ咲学園",
+        "role": "優木せつ菜（旧キャスト）",
+        "source": "https://www.lovelive-anime.jp/nijigasaki/cast.php"
+      },
+      {
+        "id": "female-af41ef065675",
+        "group": "Liella!",
+        "role": "澁谷かのん",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-6d53f2c72304",
+        "group": "Liella!",
+        "role": "唐可可",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-b54a8d54c77a",
+        "group": "Liella!",
+        "role": "嵐千砂都",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-ef927c5895da",
+        "group": "Liella!",
+        "role": "平安名すみれ",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-0a89f2cac6c6",
+        "group": "Liella!",
+        "role": "葉月恋",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-4b3c1a16c8b9",
+        "group": "Liella!",
+        "role": "桜小路きな子",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-8764f7f3731b",
+        "group": "Liella!",
+        "role": "米女メイ",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-38d808c1ead1",
+        "group": "Liella!",
+        "role": "若菜四季",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-14288f8f65bc",
+        "group": "Liella!",
+        "role": "鬼塚夏美",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-a39e81a3d13e",
+        "group": "Liella!",
+        "role": "ウィーン・マルガレーテ",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-02690510aac4",
+        "group": "Liella!",
+        "role": "鬼塚冬毬",
+        "source": "https://www.lovelive-anime.jp/yuigaoka/caststaff/"
+      },
+      {
+        "id": "female-6e5716dede49",
+        "group": "蓮ノ空",
+        "role": "日野下花帆",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-3ff0a635509f",
+        "group": "蓮ノ空",
+        "role": "乙宗梢",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-b084e3c4b149",
+        "group": "蓮ノ空",
+        "role": "村野さやか",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-f63c0641039c",
+        "group": "蓮ノ空",
+        "role": "夕霧綴理",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-0698c91bce22",
+        "group": "蓮ノ空",
+        "role": "大沢瑠璃乃",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-1d3c27ebacfe",
+        "group": "蓮ノ空",
+        "role": "藤島慈",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-3e37800dee42",
+        "group": "蓮ノ空",
+        "role": "百生吟子",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-5586a3de5631",
+        "group": "蓮ノ空",
+        "role": "徒町小鈴",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-e2111fcbfc63",
+        "group": "蓮ノ空",
+        "role": "安養寺姫芽",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-e3d1e7c532b8",
+        "group": "蓮ノ空",
+        "role": "桂城泉",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-0d91ae112ff0",
+        "group": "蓮ノ空",
+        "role": "セラス柳田リリエンフェルト",
+        "source": "https://www.lovelive-anime.jp/hasunosora/movie/cast-staff/"
+      },
+      {
+        "id": "female-b6fb395349cf",
+        "group": "いきづらい部！",
+        "role": "高橋ポルカ",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-a2ea6081a2e9",
+        "group": "いきづらい部！",
+        "role": "麻布麻衣",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-032620a884bc",
+        "group": "いきづらい部！",
+        "role": "五桐玲",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-682425025194",
+        "group": "いきづらい部！",
+        "role": "駒形花火",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-9ebf899da5cd",
+        "group": "いきづらい部！",
+        "role": "金澤奇跡",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-1faa8769ec63",
+        "group": "いきづらい部！",
+        "role": "調布のりこ",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-afe7b9177f75",
+        "group": "いきづらい部！",
+        "role": "春宮ゆくり",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-406c52bcf42c",
+        "group": "いきづらい部！",
+        "role": "此花輝夜",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-567241bc6696",
+        "group": "いきづらい部！",
+        "role": "山田真緑",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-013377c5d607",
+        "group": "いきづらい部！",
+        "role": "佐々木翔音",
+        "source": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_5130"
+      },
+      {
+        "id": "female-93d3723cc77c",
+        "group": "Saint Snow",
+        "role": "鹿角聖良",
+        "source": "https://www.lovelive-anime.jp/"
+      },
+      {
+        "id": "female-95211a96ca37",
+        "group": "Saint Snow",
+        "role": "鹿角理亞",
+        "source": "https://www.lovelive-anime.jp/"
+      },
+      {
+        "id": "female-26746d3b5635",
+        "group": "Sunny Passion",
+        "role": "柊摩央",
+        "source": "https://www.lovelive-anime.jp/"
+      },
+      {
+        "id": "female-13ec1119cdaf",
+        "group": "Sunny Passion",
+        "role": "聖澤悠奈",
+        "source": "https://www.lovelive-anime.jp/"
+      },
+      {
+        "id": "female-2b2b49f22be2",
+        "group": "A-RISE",
+        "role": "統堂英玲奈",
+        "source": "https://www.lovelive-anime.jp/"
+      },
+      {
+        "id": "female-883be8c536fe",
+        "group": "A-RISE",
+        "role": "綺羅ツバサ",
+        "source": "https://www.lovelive-anime.jp/"
+      },
+      {
+        "id": "female-ca40ac2f3713",
+        "group": "A-RISE",
+        "role": "優木あんじゅ",
+        "source": "https://www.lovelive-anime.jp/"
+      }
+    ]
+  }
+}

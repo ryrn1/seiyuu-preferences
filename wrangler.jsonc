@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // 改成 Cloudflare 控制台中现有 Worker 的名称，才会更新原网址。
+  "name": "seiyuu-preferences",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"],
+  },
+  "vars": { "DEEPSEEK_MODEL": "deepseek-flash" },
+  "ratelimits": [
+    {
+      "name": "AI_RATE_LIMIT",
+      "namespace_id": "119812",
+      "simple": { "limit": 3, "period": 60 },
+    },
+  ],
+}
