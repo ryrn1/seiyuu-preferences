@@ -7,6 +7,34 @@ import collections from "../data/collections.json";
 import { SAMPLING_POLICY } from "../config/sampling";
 const people: Seiyuu[] = raw;
 describe("正式题库完整性", () => {
+  it("总表统一使用成对的作品和角色，支持新旧记录导入", () => {
+    for (const p of raw) {
+      expect(
+        p.credits.every(
+          (c) =>
+            c.work && c.role && (!c.source || c.source.startsWith("https://")),
+        ),
+      ).toBe(true);
+      expect(
+        [p.sources, p.fields, p.tags, p.catalog_tags].every(Array.isArray),
+      ).toBe(true);
+    }
+    const person = people.find((p) => p.curation)!;
+    const { credits, ...base } = person;
+    const legacy = {
+      ...base,
+      curation: { ...person.curation, credits },
+      representative_works: credits!.map((c) => c.work),
+      representative_roles: credits!.map((c) => c.role),
+    };
+    expect(validateSession({ ...session(), people: [legacy] })).toBe(true);
+    expect(
+      validateSession({
+        ...session(),
+        people: [{ ...person, credits: [{ work: "缺角色" }] }],
+      }),
+    ).toBe(false);
+  });
   it("第五组只追加73位缺失成员，原412条记录仍保留", () => {
     const batch = collections.find((c) => c.id === "women-banglove-05")!;
     expect(batch.ids).toHaveLength(73);
@@ -86,8 +114,8 @@ describe("正式题库完整性", () => {
           p.tags?.includes("アイドルマスター") &&
           p.tags.includes("待核验") &&
           !p.curation &&
-          p.representative_works?.length === 1 &&
-          p.representative_roles?.length === 1,
+          p.credits?.length === 1 &&
+          !!p.credits[0].role,
       ),
     ).toBe(true);
     const series = [
@@ -111,16 +139,14 @@ describe("正式题库完整性", () => {
     for (const person of women) {
       expect(person.curation?.policy).toBe(SAMPLING_POLICY.version);
       expect(
-        new Set(person.curation?.credits.map((c) => c.work)).size,
+        new Set(person.credits?.map((c) => c.work)).size,
       ).toBeGreaterThanOrEqual(SAMPLING_POLICY.minimumDistinctWorks);
       expect(
-        person.curation?.credits.every(
+        person.credits?.every(
           (c) => c.role.trim() && c.source.startsWith("https://"),
         ),
       ).toBe(true);
-      expect(person.representative_works).toHaveLength(
-        person.curation!.credits.length,
-      );
+
       if (person.agency)
         agencies.set(person.agency, (agencies.get(person.agency) || 0) + 1);
     }

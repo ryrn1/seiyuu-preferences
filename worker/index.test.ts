@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import worker, { prepareInput, type Env } from "./index";
-import people from "../src/data/seiyuu.json";
+import people from "../src/data";
 
 const id = people[0].id;
 const payload = { ratingScale: "preference-v1", answers: [{ id, value: 0 }] };

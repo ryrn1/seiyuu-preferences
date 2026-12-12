@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { AudioLines, Moon, Sun, ArrowUpRight, X } from "lucide-react";
-import rawData from "./data/seiyuu.json";
-import type { Mode, Seiyuu, Session } from "./types";
+import data from "./data";
+import type { Mode, Session } from "./types";
 import Home from "./pages/Home";
 import Quiz from "./pages/Quiz";
 import History from "./pages/History";
@@ -12,7 +12,6 @@ import CurationPolicy from "./components/CurationPolicy";
 import { filterBank, type Bank } from "./config/banks";
 const Results = lazy(() => import("./pages/Results"));
 const Catalog = lazy(() => import("./pages/Catalog"));
-const data: Seiyuu[] = rawData;
 const initialCurrent = read<Session | null>("current", null);
 export default function App() {
   const [current, setCurrent] = useState<Session | null>(

@@ -1,5 +1,11 @@
 import {
   ArrowUpRight,
+  Sparkles,
+  Gamepad2,
+  Star,
+  Guitar,
+  Music2,
+  LayoutGrid,
   ArrowRight,
   Zap,
   Layers3,
@@ -11,6 +17,15 @@ import { useState } from "react";
 import type { Mode, Seiyuu, Session } from "../types";
 import { MODES } from "../config/scoring";
 import { BANKS, filterBank, type Bank } from "../config/banks";
+import VoiceWave from "../components/VoiceWave";
+const icons = {
+  core: Sparkles,
+  extended: Gamepad2,
+  imas: Star,
+  bangdream: Guitar,
+  lovelive: Music2,
+  all: LayoutGrid,
+};
 export default function Home({
   data,
   initialBank = "core",
@@ -76,6 +91,7 @@ export default function Home({
   return (
     <>
       <section className="hero">
+        <VoiceWave />
         <div className="hero-copy">
           <h1>
             你的耳朵，
@@ -91,77 +107,54 @@ export default function Home({
                   ?.scrollIntoView({ behavior: "smooth" })
               }
             >
-              开始填写 <ArrowRight size={17} />
+              挑选声优 <ArrowRight size={17} />
             </button>
             <button className="text-button" onClick={onAbout}>
-              了解填写方式 <ArrowUpRight size={15} />
+              填写说明 <ArrowUpRight size={15} />
             </button>
           </div>
-        </div>
-      </section>
-      <section className="stats-strip">
-        <div>
-          <b>
-            {data.length}
-            <span> 位</span>
-          </b>
-          <p>当前收录声优</p>
-        </div>
-        <div>
-          <b>
-            {men}
-            <span> 位</span>
-            <i>/</i>
-            {women}
-            <span> 位</span>
-          </b>
-          <p>当前题库男性 / 女性</p>
-        </div>
-        <div>
-          <b>
-            {bankData.length}
-            <span> 位</span>
-          </b>
-          <p>{BANKS[bank].name}</p>
-        </div>
-        <div>
-          <b>
-            {Math.max(1, Math.ceil((count * 4) / 60))}–
-            {Math.max(2, Math.ceil((count * 7) / 60))}
-            <span> 分钟</span>
-          </b>
-          <p>当前模式预计用时</p>
         </div>
       </section>
       <section id="modes" className="mode-section">
         <div className="section-heading">
           <div>
-            <h2>按标签选人，再选题量</h2>
+            <h2>选择声优范围</h2>
           </div>
+          <button className="text-button" onClick={onHistory}>
+            我的记录 <ArrowUpRight size={16} />
+          </button>
         </div>
         <div className="bank-selector" role="group" aria-label="标签范围">
-          {(Object.keys(BANKS) as Bank[]).map((key) => (
-            <button
-              key={key}
-              aria-pressed={bank === key}
-              className={bank === key ? "bank-selected" : ""}
-              onClick={() => {
-                setBank(key);
-                setGender("all");
-                setEra("all");
-                setCustomCount("");
-              }}
-            >
-              <span>
-                <b>{BANKS[key].name}</b>
-                <strong>{filterBank(data, key).length} 位</strong>
-              </span>
-              <p>{BANKS[key].description}</p>
-            </button>
-          ))}
+          {(Object.keys(BANKS) as Bank[]).map((key) => {
+            const Icon = icons[key];
+            return (
+              <button
+                key={key}
+                aria-pressed={bank === key}
+                className={bank === key ? "bank-selected" : ""}
+                onClick={() => {
+                  setBank(key);
+                  setGender("all");
+                  setEra("all");
+                  setCustomCount("");
+                }}
+              >
+                <span className={"bank-icon " + key}>
+                  <Icon size={22} />
+                </span>
+                <span className="bank-label">
+                  <b>{BANKS[key].name.replace("专题", "").trim()}</b>
+                  <strong>{filterBank(data, key).length} 位</strong>
+                </span>
+                <span className="select-indicator">
+                  {bank === key && <Check size={14} strokeWidth={3} />}
+                </span>
+              </button>
+            );
+          })}
         </div>
         <div className="gender-scope">
-          <span id="gender-scope-label">测试范围</span>
+          <span id="gender-scope-label">性别</span>
           <div
             className="gender-options"
             role="group"
@@ -185,14 +178,22 @@ export default function Home({
             ))}
           </div>
         </div>
+        <div className="section-heading">
+          <h2>选择题量</h2>
+          <span>{available} 位可选</span>
+        </div>
         <div className="mode-grid">
           {(Object.keys(MODES) as Mode[]).map((key, i) => {
             const m = MODES[key],
               Icon = [Zap, Layers3, Orbit][i];
             return (
               <button
-                className={`mode-card ${mode === key ? "selected" : ""}`}
-                onClick={() => setMode(key)}
+                className={`mode-card ${mode === key && !customCount ? "selected" : ""}`}
+                aria-pressed={mode === key && customCount === ""}
+                onClick={() => {
+                  setMode(key);
+                  setCustomCount("");
+                }}
                 key={key}
               >
                 <div className="mode-top">
@@ -213,7 +214,7 @@ export default function Home({
                     <b>{Math.min(m.count, available)}</b> 位声优{" "}
                   </span>
                   <span className="select-indicator">
-                    {mode === key && <Check size={13} />}
+                    {mode === key && !customCount && <Check size={13} />}
                   </span>
                 </div>
               </button>
@@ -279,10 +280,13 @@ export default function Home({
           <div>
             <span className="tiny-dot" /> 已选择{" "}
             <strong>
-              {BANKS[bank].name} · {MODES[mode].name} ·{" "}
-              {gender === "all" ? "全部声优" : `${gender}声优`}
+              {BANKS[bank].name} · {customCount ? "自选题量" : MODES[mode].name}{" "}
+              · {gender === "all" ? "全部声优" : `${gender}声优`}
             </strong>
-            <span className="start-count">共 {count} 位声优</span>
+            <span className="start-count">
+              共 {count} 位声优 · 约 {Math.max(1, Math.ceil((count * 5) / 60))}{" "}
+              分钟
+            </span>
           </div>
           <button
             className="button primary"
@@ -317,26 +321,6 @@ export default function Home({
             </button>
           </div>
         )}
-      </section>
-      <section className="discovery">
-        <div className="discovery-title">
-          <h2>我的填写记录</h2>
-          <button className="text-button" onClick={onHistory}>
-            查看我的历史喜好表 <ArrowUpRight size={15} />
-          </button>
-        </div>
-        <div className="discovery-item">
-          <span>01</span>
-          <h3>选择你的 GOAT</h3>
-        </div>
-        <div className="discovery-item">
-          <span>02</span>
-          <h3>记录真实喜好</h3>
-        </div>
-        <div className="discovery-item">
-          <span>03</span>
-          <h3>导出完整表格</h3>
-        </div>
       </section>
     </>
   );

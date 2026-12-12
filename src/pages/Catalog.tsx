@@ -142,11 +142,9 @@ export default function Catalog({
                               </a>
                             </div>
                           ))
-                        : (p.representative_works ?? []).map((work, i) => (
-                            <div key={`${work}-${i}`}>
-                              {work}
-                              {p.representative_roles?.[i] &&
-                                ` · ${p.representative_roles[i]}`}
+                        : (p.credits ?? []).map(({ work, role }, i) => (
+                            <div key={i}>
+                              {work} · {role}
                             </div>
                           ))}
                     </td>

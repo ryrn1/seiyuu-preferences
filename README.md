@@ -52,7 +52,11 @@ AI 接口部署、密钥配置与本地调试见 [DeepSeek 部署说明](DEPLOY.
 
 `src/data/seiyuu.json` 包含485位声优（女性473、男性12）。前两组200位女性按至少两部不同作品具名角色及来源核验，已填写的单一事务所最多15人。第三、四组各100位快速扩展，带“待核验”标签；第四组为《偶像大师》专题，保留系列与角色参考，不冒充两部作品已核验履历。未核实的事务所及年份留空，不能据此保证全体400位的事务所分布。快速填写优先核心精选，单一事务所原则上不超过20%；范围过窄时回填以保证题量。
 
-完整来源见 [题库选样与逐人履历](src/data/CURATION.md)、[第二组新增名单](src/data/CURATION-BATCH-2.md) 、[第三组快速扩展名单](src/data/CURATION-BATCH-3.md) 、[第四组偶像大师名单](src/data/CURATION-BATCH-4.md) 和 [批次清单](src/data/collections.json)。前两组核对日期2026-12-07，第三、四组整理日期2026-12-08，当前题库版本 `2026.12.08-tags.8`。未核实的年份及所属等字段留空。
+完整来源见 [题库选样与逐人履历](src/data/CURATION.md)、[第二组新增名单](src/data/CURATION-BATCH-2.md) 、[第三组快速扩展名单](src/data/CURATION-BATCH-3.md) 、[第四组偶像大师名单](src/data/CURATION-BATCH-4.md) 和 [批次清单](src/data/collections.json)。前两组核对日期2026-12-07，第三、四组整理日期2026-12-08，当前题库版本 `2026.12.12-credits.9`。未核实的年份及所属等字段留空。
+
+## 数据格式
+
+总表中每人一个稳定 ID。姓名、罗马字、性别和事务所使用字符串，缺失的罗马字和事务所留空。领域、分类、资料标记、来源、出演记录均为数组。每条 `credits` 包含 `work`、`role` 和 `source`，无对应来源时留空。仅经过履历核验的记录有 `curation` 元数据。旧备份仍支持独立的作品与角色数组及嵌套履历。
 
 ## 主要文件
 
@@ -63,7 +67,7 @@ AI 接口部署、密钥配置与本地调试见 [DeepSeek 部署说明](DEPLOY.
 - `src/pages/History.tsx`：历史与备份。
 - `src/config/scoring.ts`：五档原文、旧记录兼容选项与题量配置。
 - `src/utils/export.ts`：TXT 和 JSON 导出。
-- `src/styles.css`：界面样式。
+- `src/styles.css`：样式入口，具体布局和主题位于 `src/styles/`。
 
 - `src/components/AIAnalysis.tsx`：AI 生成按钮、结果与缓存。
 - `worker/prompt.ts`：二次元损友风格提示词。

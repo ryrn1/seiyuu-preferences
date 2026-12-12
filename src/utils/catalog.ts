@@ -34,8 +34,7 @@ export function filterCatalog(
             p.name_ja,
             p.name_zh,
             p.name_romaji,
-            ...(p.representative_works ?? []),
-            ...(p.representative_roles ?? []),
+            ...(p.credits ?? []).flatMap(({ work, role }) => [work, role]),
             ...topicCredits(p.id).flatMap((credit) => [
               credit.group,
               credit.role,

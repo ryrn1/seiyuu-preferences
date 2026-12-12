@@ -1,4 +1,4 @@
-import type { Session } from "../types";
+import type { Credit, Session } from "../types";
 import { levelsFor } from "../config/scoring";
 import { isCustomAnswer } from "./answers";
 import { BANKS } from "../config/banks";
@@ -20,6 +20,18 @@ export function clear() {
   Object.keys(localStorage)
     .filter((k) => k.startsWith(PREFIX))
     .forEach((k) => localStorage.removeItem(k));
+}
+function validCredits(value: unknown): value is Credit[] {
+  return (
+    Array.isArray(value) &&
+    value.every(
+      (c) =>
+        c &&
+        typeof c.work === "string" &&
+        typeof c.role === "string" &&
+        typeof c.source === "string",
+    )
+  );
 }
 export function validateSession(value: unknown): value is Session {
   if (!value || typeof value !== "object") return false;
@@ -86,6 +98,8 @@ export function validateSession(value: unknown): value is Session {
       "representative_roles",
       "representative_works",
       "sources",
+      "tags",
+      "catalog_tags",
     ] as const) {
       if (
         p[key] !== undefined &&
@@ -94,6 +108,7 @@ export function validateSession(value: unknown): value is Session {
       )
         return false;
     }
+    if (p.credits !== undefined && !validCredits(p.credits)) return false;
     if (p.curation !== undefined) {
       const c = p.curation;
       if (
@@ -101,14 +116,7 @@ export function validateSession(value: unknown): value is Session {
         typeof c.policy !== "string" ||
         typeof c.checked_at !== "string" ||
         ![1, 2].includes(c.priority) ||
-        !Array.isArray(c.credits) ||
-        !c.credits.every(
-          (credit) =>
-            credit &&
-            typeof credit.work === "string" &&
-            typeof credit.role === "string" &&
-            typeof credit.source === "string",
-        )
+        !validCredits(c.credits ?? p.credits)
       )
         return false;
     }

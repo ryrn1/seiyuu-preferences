@@ -1,3 +1,8 @@
+export interface Credit {
+  work: string;
+  role: string;
+  source: string;
+}
 export interface Seiyuu {
   id: string;
   name_ja: string;
@@ -10,6 +15,8 @@ export interface Seiyuu {
   generation?: string;
   popularity_tier?: number | null;
   fields?: string[];
+  credits?: Credit[];
+  // Older JSON backups stored parallel arrays and nested credits.
   representative_roles?: string[];
   representative_works?: string[];
   image?: string | null;
@@ -20,7 +27,7 @@ export interface Seiyuu {
     policy: string;
     checked_at: string;
     priority: number;
-    credits: { work: string; role: string; source: string }[];
+    credits?: Credit[];
   };
 }
 export type Mode = "quick" | "standard" | "full";

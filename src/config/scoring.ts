@@ -81,7 +81,7 @@ export const MODES = {
     description: "遍历当前题库，绘制你的完整声优认知图谱。",
   },
 };
-export const DATABASE_VERSION = "2026.12.08-tags.8";
+export const DATABASE_VERSION = "2026.12.12-credits.9";
 export function sessionLabel(session: {
   mode: keyof typeof MODES;
   requestedCount?: number;

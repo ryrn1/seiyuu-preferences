@@ -1,4 +1,4 @@
-import people from "../src/data/seiyuu.json";
+import people from "../src/data";
 import { LEVELS } from "../src/config/scoring";
 import { SYSTEM_PROMPT } from "./prompt";
 import { isCustomAnswer } from "../src/utils/answers";
@@ -108,7 +108,7 @@ export function prepareInput(value: unknown) {
       ...(custom ? { comment: row.value.trim() } : {}),
       ...(row.value !== 4 && "curation" in person && person.curation
         ? {
-            credits: person.curation.credits
+            credits: person.credits
               .slice(0, 2)
               .map((credit) => `${credit.work} / ${credit.role}`),
           }
